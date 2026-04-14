@@ -6,9 +6,8 @@ An AI-powered web application that transforms your notes into concise summaries 
 
 **Team Name:** Smart Notes Squad  
 **Members:**
-- Shiksha Raturi (Lead)
-- Harshita Sharma
-- Garima Pal
+- Deepanshu Bhatt (Lead)
+- Shiksha Raturi
 
 ## ✨ Features
 
